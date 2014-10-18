@@ -1,1 +1,1 @@
-TBA
+Please refer to [the Jeykll documentation on deployment](http://jekyllrb.com/docs/github-pages/). We currently use GitHub pages on a custom domain, hence the `gh-pages` branch and `CNAME` file with contents of `ieee.iit.io`. Any change made on the `gh-pages` branch will get synced by GitHub pages and should show up on [ieee.iit.io](http://ieee.iit.io).
