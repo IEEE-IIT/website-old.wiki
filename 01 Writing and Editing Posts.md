@@ -8,6 +8,6 @@ The Jekyll documentation [has a great guide](http://jekyllrb.com/docs/posts/) on
 
 If you want to use the web interface instead, see [GitHub's help section](https://help.github.com/categories/manipulating-files/) on the matter.
 
-# Uploading Media
+## Uploading Media
 
 Generally, it is a bad practice to upload non text-based files to a GitHub repository. Instead, one should use a file storage service such as Google Drive or Dropbox. We have both - if you have a PDF or other large file which cannot be stored in `/public/media`, please use one of those services and link appropriately.
