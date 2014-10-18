@@ -2,7 +2,7 @@ Welcome to the website wiki!
 
 This will contain the documentation relating to the IEEE website.
 
-Sections:
+## Sections:
 
 0. [Getting Started](https://github.com/IEEE-IIT/website/wiki/00-Getting-Started)
 1. [Writing and Editing Posts](https://github.com/IEEE-IIT/website/wiki/01-Writing-and-Editing-Posts)
