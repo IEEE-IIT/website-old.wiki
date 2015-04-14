@@ -14,4 +14,7 @@ If you want to use the web interface instead, see [GitHub's help section](https:
 
 Generally, it is a bad practice to upload non text-based files to a GitHub repository. Instead, one should use a file storage service such as Google Drive or Dropbox. We have both - if you have a PDF or other large file which cannot be stored in `/public/media`, please use one of those services and link appropriately.
 
+### Check these references:
+* [http://www.spanishdict.com/answers/152876/line-breaks-pictures-links-and-other-formatting-tricks-](http://www.spanishdict.com/answers/152876/line-breaks-pictures-links-and-other-formatting-tricks-)
+* [https://guides.github.com/features/mastering-markdown/](https://guides.github.com/features/mastering-markdown/)
 *Expansion of this section is needed.*
