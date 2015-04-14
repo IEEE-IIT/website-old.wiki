@@ -16,5 +16,6 @@ Generally, it is a bad practice to upload non text-based files to a GitHub repos
 
 ### Check these references:
 * [http://www.spanishdict.com/answers/152876/line-breaks-pictures-links-and-other-formatting-tricks-](http://www.spanishdict.com/answers/152876/line-breaks-pictures-links-and-other-formatting-tricks-)
-* [https://guides.github.com/features/mastering-markdown/](https://guides.github.com/features/mastering-markdown/)
+* [https://guides.github.com/features/mastering-markdown/](https://guides.github.com/features/mastering-markdown/)  
+
 *Expansion of this section is needed.*
